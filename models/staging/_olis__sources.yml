@@ -1,0 +1,43 @@
+version: 2
+
+sources:
+  - name: olist_raw
+    description: "Données brutes"
+    database: olist
+    schema: RAW
+    tables:
+      - name: OLIST_ORDERS
+        description: "olist orders table"
+        columns:
+          - name: order_id
+            tests: [unique, not_null]
+
+      - name: OLIST_GEOLOCATION
+        description: "olist geolocation table"
+
+      - name: OLIST_CUSTOMERS
+        description: "olist customers table"
+        columns:
+          - name: customer_id
+            tests: [unique, not_null]
+
+      - name: OLIST_ORDER_ITEMS
+        description: "olist order items table"
+
+      - name: OLIST_ORDER_PAYMENTS
+        description: "olist order payments table"
+
+      - name: OLIST_ORDER_REVIEWS
+        description: "olist order reviews table"
+
+      - name: OLIST_PRODUCTS
+        description: "olist products table"
+        columns:
+          - name: product_id
+            tests: [unique, not_null]
+
+      - name: OLIST_SELLERS
+        description: "olist sellers table"
+        columns:
+          - name: seller_id
+            tests: [unique, not_null]
